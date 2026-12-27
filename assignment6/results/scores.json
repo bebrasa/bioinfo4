@@ -1,0 +1,56 @@
+[
+  {
+    "mode": 1,
+    "affinity_kcal_mol": -5.423,
+    "rmsd_lb": 0.0,
+    "rmsd_ub": 0.0
+  },
+  {
+    "mode": 2,
+    "affinity_kcal_mol": -3.925,
+    "rmsd_lb": 7.534,
+    "rmsd_ub": 10.68
+  },
+  {
+    "mode": 3,
+    "affinity_kcal_mol": -2.626,
+    "rmsd_lb": 5.761,
+    "rmsd_ub": 9.413
+  },
+  {
+    "mode": 4,
+    "affinity_kcal_mol": -2.52,
+    "rmsd_lb": 7.123,
+    "rmsd_ub": 10.81
+  },
+  {
+    "mode": 5,
+    "affinity_kcal_mol": -1.568,
+    "rmsd_lb": 3.949,
+    "rmsd_ub": 9.855
+  },
+  {
+    "mode": 6,
+    "affinity_kcal_mol": -1.053,
+    "rmsd_lb": 6.225,
+    "rmsd_ub": 10.29
+  },
+  {
+    "mode": 7,
+    "affinity_kcal_mol": -1.026,
+    "rmsd_lb": 4.398,
+    "rmsd_ub": 8.739
+  },
+  {
+    "mode": 8,
+    "affinity_kcal_mol": -0.9918,
+    "rmsd_lb": 4.347,
+    "rmsd_ub": 8.667
+  },
+  {
+    "mode": 9,
+    "affinity_kcal_mol": -0.4949,
+    "rmsd_lb": 1.244,
+    "rmsd_ub": 2.004
+  }
+]

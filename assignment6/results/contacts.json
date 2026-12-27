@@ -1,0 +1,38 @@
+[
+  {
+    "chain": "B",
+    "resi": 690,
+    "resname": "ASP",
+    "min_distance_A": 2.63
+  },
+  {
+    "chain": "B",
+    "resi": 691,
+    "resname": "LYS",
+    "min_distance_A": 2.75
+  },
+  {
+    "chain": "B",
+    "resi": 658,
+    "resname": "ASN",
+    "min_distance_A": 3.16
+  },
+  {
+    "chain": "A",
+    "resi": 866,
+    "resname": "HIS",
+    "min_distance_A": 3.57
+  },
+  {
+    "chain": "B",
+    "resi": 655,
+    "resname": "MET",
+    "min_distance_A": 3.63
+  },
+  {
+    "chain": "A",
+    "resi": 559,
+    "resname": "GLU",
+    "min_distance_A": 3.78
+  }
+]

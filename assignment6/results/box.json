@@ -1,0 +1,19 @@
+{
+  "center": [
+    -20.706,
+    5.986,
+    24.926
+  ],
+  "size": [
+    26.0,
+    26.0,
+    26.0
+  ],
+  "reference": "centroid of MAH A 201, the HMG-like ligand in 1DQA",
+  "chains": [
+    "A",
+    "B"
+  ],
+  "exhaustiveness": 8,
+  "seed": 42
+}
